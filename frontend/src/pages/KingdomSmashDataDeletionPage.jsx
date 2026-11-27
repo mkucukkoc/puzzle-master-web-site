@@ -83,6 +83,7 @@ const KingdomSmashDataDeletionPage = () => {
               <li>{isTR ? 'Bulut kaydınız (bölümler, altınlar, güçlendiriciler ve tüm oyun ilerlemesi)' : 'Your cloud save (levels, coins, boosters and all game progress)'}</li>
               <li>{isTR ? 'Profil adınız, avatarınız ve dünya sıralamasındaki yeriniz' : 'Your profile name, avatar and place on the world leaderboard'}</li>
               <li>{isTR ? 'Davet kodunuz ve davet bilgileriniz' : 'Your invite code and invite details'}</li>
+              <li>{isTR ? 'Takım üyeliğiniz, arkadaşlıklarınız, arkadaşlık istekleriniz, takım sohbeti ve direkt mesajlarınız, engellemeleriniz ve yaptığınız şikâyetler' : 'Your team membership, friendships, friend requests, team chat and direct messages, blocks and reports you made'}</li>
             </ul>
             <p className="font-bold text-white">{isTR ? 'Saklananlar ve süreleri:' : 'Kept, and for how long:'}</p>
             <ul className="list-disc pl-6 space-y-1 text-white/80">

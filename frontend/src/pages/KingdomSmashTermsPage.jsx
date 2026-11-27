@@ -42,6 +42,7 @@ const KingdomSmashTermsPage = () => {
             </div>
             <h1 className="mt-6 text-3xl sm:text-4xl font-black text-white">{t('Kullanım Koşulları', 'Terms of Use')}</h1>
             <p className="mt-3 text-white/80">{t('Yürürlük tarihi: 1 Kasım 2026', 'Effective date: November 1, 2026')}</p>
+            <p className="mt-1 text-white/70 text-sm">{t('Son güncelleme: 27 Kasım 2026', 'Last updated: November 27, 2026')}</p>
           </div>
 
           <div className="space-y-5">
@@ -133,6 +134,24 @@ const KingdomSmashTermsPage = () => {
                 {t(
                   'Bu kuralları ihlal eden oyuncuların ilerlemesini sıfırlayabilir, sıralamadan çıkarabilir veya hizmete erişimini sonlandırabiliriz.',
                   'We may reset the progress of, remove from the leaderboard or end access for players who break these rules.'
+                )}
+              </p>
+            </Section>
+
+            <Section title={t('7.1 Takımlar, Sohbet ve Direkt Mesajlar', '7.1 Teams, Chat and Direct Messages')}>
+              <p>
+                {t(
+                  'Takım sohbeti ve arkadaşlar arası direkt mesajlar oyun hakkında dostça sohbet ve yardımlaşma içindir. Diğer oyunculara hakaret etmeyin, tehdit etmeyin, taciz veya zorbalık yapmayın; cinsel, nefret içeren veya şiddet barındıran içerik, spam, reklam ya da bağlantı (link) paylaşmayın ve kişisel bilgilerinizi ya da başkalarının kişisel bilgilerini (gerçek ad, telefon numarası, adres, e-posta veya sosyal medya hesabı gibi) paylaşmayın. Oyuncu ve takım adları ile açıklamaları da aynı kurallara tabidir. Takım kurma, katılım istekleri, günlük arkadaşlık isteği sınırları ve can/altın yardımlaşması oyundaki seviye ve bekleme süresi kurallarına göre çalışır. Mesajlar otomatik olarak filtrelenir; mesajları şikâyet edebilir, oyuncuları engelleyebilir ve Ayarlar’dan sohbeti kapatabilirsiniz. Bu kuralları ihlal eden mesajları gizleyebilir, oyuncu veya takım adlarını değiştirebilir, sohbet erişimini veya hesapları kısıtlayabilir ya da askıya alabiliriz.',
+                  'Team chat and direct messages between friends are for friendly talk about the game and helping one another. Do not insult, threaten, harass or bully other players; do not post sexual, hateful or violent content, spam, advertising or links; and do not share personal information (yours or anyone else’s), such as real names, phone numbers, addresses, email addresses or social media accounts. Player and team names and descriptions must follow the same rules. Creating teams, join requests, daily friend request limits and life/coin helps are subject to the in-game level and cooldown rules. Messages are filtered automatically, and you can report messages, block players and turn chat off in Settings. We may hide messages, rename players or teams, and limit or suspend chat or accounts that break these rules.'
+                )}
+              </p>
+            </Section>
+
+            <Section title={t('7.2 Turnuvalar, Haftalık Yarış ve Canlı Etkinlikler', '7.2 Tournaments, Weekly Race and Live Events')}>
+              <p>
+                {t(
+                  'Turnuvalar, Haftalık Yarış, Kraliyet Balonu ve İzle ve Kazan (Watch & Win) gibi canlı etkinlikler belirli sürelerle sunulur ve internet bağlantısı gerektirebilir. Etkinlik kuralları, puanlama ve ödüller oyun içinde gösterildiği gibidir ve zaman zaman güncellenebilir. Adil oyunu korumak amacıyla olağan dışı bölüm artışları, manipüle edilmiş kayıtlar veya şüpheli puanlar sunucu tarafından filtrelenerek genel sıralamalardan ve ödüllerden hariç tutulabilir. Etkinliklerden kazanılan tüm ödüller sanal ürün niteliğindedir ve 5. madde hükümlerine tabidir.',
+                  'Live events such as Tournaments, Weekly Race, Royal Balloon and Watch & Win are offered for limited periods and may require an internet connection. Event rules, scoring and prizes are as shown in the game and may be updated from time to time. To protect fair play, unusual level jumps, modified saves or suspect scores may be filtered by our server and excluded from public leaderboards and prizes. All rewards earned from events are virtual items subject to Section 5.'
                 )}
               </p>
             </Section>

@@ -34,6 +34,8 @@ const KingdomSmashPrivacyPage = () => {
       'Kraliyet Mühürleri görevleri, Günlük Hediye, Krallık Partisi, Kumbara ve etkinlik ilerlemeleri',
       'Profil adınız, seçtiğiniz avatar ve çerçeve',
       'Ses, müzik ve titreşim tercihleri; reklamsız süre bilgisi',
+      'Kraliyet Balonu, İzle ve Kazan (Watch & Win), Turnuvalar, Haftalık Yarış ilerlemeleri ve profil istatistikleri (ilk denemede kazanma, en iyi seri, etkinlik galibiyetleri)',
+      'Sohbet kapatma (Chat Off) tercihi ve engellenen oyuncu listesi önbelleği',
     ],
     [
       'Game progress: the level you have reached, stars earned and your place on the Kingdom Road',
@@ -41,6 +43,8 @@ const KingdomSmashPrivacyPage = () => {
       'Royal Seals tasks, Daily Gift, Kingdom Party, Piggy Bank and event progress',
       'Your profile name and the avatar and frame you chose',
       'Sound, music and vibration preferences; any ad-free time you own',
+      'Royal Balloon, Watch & Win, Tournaments, Weekly Race progress and profile stats (first-try wins, best streak, event wins)',
+      'Chat Off preference and local cache of blocked players',
     ]
   );
 
@@ -52,6 +56,7 @@ const KingdomSmashPrivacyPage = () => {
       'İsteğe bağlı hesap: seçtiğiniz kullanıcı adı ve şifreniz. Şifreniz yalnızca geri döndürülemez biçimde tuzlanmış özet (scrypt hash) olarak saklanır; hiçbir zaman düz metin olarak tutulmaz',
       'Arkadaş davetleri: davet kodunuz, kodunuzla katılan oyuncu sayısı ve kazanılan ödüller. Android’de davet bağlantısıyla yüklenen oyun, Google Play Yükleme Yönlendiricisi (Install Referrer) üzerinden yalnızca davet kodunu okur',
       'Teknik kayıtlar: IP adresi, istek zamanı, uygulama sürümü, platform ve hata kayıtları (güvenlik, kötüye kullanımı önleme ve hata ayıklama için)',
+      'Profil istatistikleri, ülke kodu (cihaz dil/bölge ayarından ülke ve takım sıralamaları için), Haftalık Yarış ve Turnuva puanları',
     ],
     [
       'A random player ID and device key created the first time you open the game (not your name or email)',
@@ -60,6 +65,7 @@ const KingdomSmashPrivacyPage = () => {
       'Optional account: the username you choose and your password. Your password is stored only as an irreversible salted hash (scrypt) and never in plain text',
       'Friend invites: your invite code, how many players joined with it and the rewards earned. On Android, a game installed from an invite link reads only the invite code through the Google Play Install Referrer',
       'Technical logs: IP address, request time, app version, platform and error reports (for security, abuse prevention and debugging)',
+      'Profile stats, country code (derived from your device locale for country and team leaderboards), and Weekly Race and Tournament scores',
     ]
   );
 
@@ -73,6 +79,9 @@ const KingdomSmashPrivacyPage = () => {
       'Çökmeleri ve hataları bulup düzeltmek, oyunun performansını iyileştirmek',
       'Hile, dolandırıcılık ve kötüye kullanımı önlemek; hizmetin güvenliğini sağlamak',
       'Destek taleplerini yanıtlamak ve yasal yükümlülükleri yerine getirmek',
+      'Takımlar, arkadaşlıklar, takım sohbeti, arkadaşlar arası direkt mesajlar, can/altın yardımlaşması ve güvenlik (filtreleme, şikâyet, engelleme) özelliklerini çalıştırmak',
+      'Turnuvalar, Haftalık Yarış, Kraliyet Balonu, İzle ve Kazan (Watch & Win) ile ülke ve takım sıralamalarını yürütmek',
+      'Anonim oynanış analitiği ve reklam kampanyası kurulum ölçümü yapmak',
     ],
     [
       'Run the game, keep your progress and restore it on a new device',
@@ -83,6 +92,9 @@ const KingdomSmashPrivacyPage = () => {
       'Find and fix crashes and bugs and improve the game’s performance',
       'Prevent cheating, fraud and abuse and keep the service secure',
       'Answer support requests and meet our legal obligations',
+      'Run teams, friendships, team chat, direct messages between friends, life/coin helps and chat safety features (filtering, reporting and blocking)',
+      'Operate Tournaments, Weekly Race, Royal Balloon, Watch & Win, and country and team leaderboards',
+      'Perform anonymous gameplay analytics and ad campaign install measurement',
     ]
   );
 
@@ -108,6 +120,9 @@ const KingdomSmashPrivacyPage = () => {
       'Google Firebase / Google Cloud Firestore (oyuncu hesabı, bulut kayıt ve sıralama verisinin saklanması)',
       'Render (oyun sunucumuzun barındırılması, Frankfurt, Avrupa Birliği)',
       'Google Play Faturalandırma ve Apple App Store (ödemeler)',
+      'Unity LevelPlay (ironSource) ve Unity Ads (reklam aracılığı ve reklam sunumu)',
+      'Google Analytics for Firebase (anonim oynanış ve performans analitiği)',
+      'Meta (Facebook) SDK (Meta Ads kampanyaları için uygulama kurulumu ve açılış ölçümü; iOS’ta izleme iznine tabidir)',
     ],
     [
       'Google AdMob (ads) and Google User Messaging Platform (consent form)',
@@ -115,6 +130,9 @@ const KingdomSmashPrivacyPage = () => {
       'Google Firebase / Google Cloud Firestore (storage of player accounts, cloud saves and leaderboard data)',
       'Render (hosting of our game server, Frankfurt, European Union)',
       'Google Play Billing and the Apple App Store (payments)',
+      'Unity LevelPlay (ironSource) and Unity Ads (ad mediation and ad serving)',
+      'Google Analytics for Firebase (anonymous gameplay and performance analytics)',
+      'Meta (Facebook) SDK (app install and app-open measurement for Meta Ads campaigns; subject to tracking permission on iOS)',
     ]
   );
 
@@ -156,6 +174,7 @@ const KingdomSmashPrivacyPage = () => {
             </div>
             <h1 className="mt-6 text-3xl sm:text-4xl font-black text-white">{t('Gizlilik Politikası', 'Privacy Policy')}</h1>
             <p className="mt-3 text-white/80">{t('Yürürlük tarihi: 4 Kasım 2026', 'Effective date: November 4, 2026')}</p>
+            <p className="mt-1 text-white/70 text-sm">{t('Son güncelleme: 27 Kasım 2026', 'Last updated: November 27, 2026')}</p>
           </div>
 
           <div className="space-y-5">
@@ -237,6 +256,30 @@ const KingdomSmashPrivacyPage = () => {
                   'If you allow notifications, the game schedules a few reminders on your phone while you are away (for example when your lives are full again, when the King’s daily gift is ready, or when a new level is waiting). They come at most four times a day and for one week after your last visit. They are created and shown by your device only, and their text includes your level number. You can turn them off at any time in your phone’s settings (Settings → Notifications → Kingdom Smash).'
                 )}
               </p>
+
+              <SubTitle>{t('3.9 Takımlar, arkadaşlar, takım sohbeti ve direkt mesajlar', '3.9 Teams, friends, team chat and direct messages')}</SubTitle>
+              <p>
+                {t(
+                  'Bir takıma katıldığınızda veya arkadaş eklediğinizde; takım üyeliğinizi ve rolünüzü, katılım isteklerinizi, arkadaş listenizi ve arkadaşlık isteklerinizi, can veya altın yardımlaşma kayıtlarınızı, takım sohbetine yazdığınız mesajları ve arkadaşlarınızla yaptığınız bire bir direkt mesajları (gönderilme zamanlarıyla birlikte) işleriz. Takım sohbeti takım üyelerinize, direkt mesajlar ise yalnızca karşılıklı arkadaş olduğunuz ilgili oyuncuya görünür. Mesajlar otomatik olarak filtrelenir: küfür, bağlantı (link), telefon numarası, e-posta adresi ve sosyal medya kullanıcı adları gizlenir ve art arda tekrar eden mesajlar sınırlandırılır. Bir mesajı şikâyet edebilir veya bir oyuncuyu engelleyebilirsiniz; şikâyetler ve engellemeler, kötüye kullanımı inceleyebilmemiz ve engellediğiniz oyuncuların tüm cihazlarınızda gizli kalması için sunucumuzda saklanır. Ayarlar bölümünden sohbeti istediğiniz zaman kapatabilirsiniz. Takım mesajları takım var olduğu sürece tutulur ve her sohbetin yalnızca son mesajları gösterilir; hesabınızı sildiğinizde arkadaşlıklarınız, takım üyeliğiniz, mesajlarınız, engellemeleriniz ve yaptığınız şikâyetler de silinir. Sohbette kesinlikle kişisel bilgilerinizi (gerçek adınız, adresiniz, telefon numaranız, okulunuz veya fotoğraflarınız) paylaşmayın.',
+                  'If you join a team or add friends, we process your team membership and role, join requests, your friend list and friend requests, life and coin help records, the messages you write in your team’s chat, and direct one-to-one messages exchanged with your friends (along with the time they were sent). Team chat is visible to the members of your team, and direct messages are visible only to the friend you message. Messages are automatically filtered: rude words, links, phone numbers, email addresses and social media handles are hidden, and repeated messages are limited. You can report a message or block a player; reports and blocks are stored on our server so that we can review abuse and so that blocked players stay hidden on every device. You can turn chat off in Settings at any time. Team messages are kept while the team exists and at most the last messages of each chat are shown; when you delete your account, your friendships, team membership, messages, blocks and reports you made are deleted too. Do not share personal information (your real name, address, phone number, school or photos) in chat.'
+                )}
+              </p>
+
+              <SubTitle>{t('3.10 Turnuvalar, Haftalık Yarış ve etkinlikler', '3.10 Tournaments, Weekly Race and live events')}</SubTitle>
+              <p>
+                {t(
+                  'Turnuvalara, Haftalık Yarış’a, Kraliyet Balonu’na veya İzle ve Kazan (Watch & Win) gibi canlı etkinliklere katıldığınızda etkinlik puanlarınızı, katılım zamanınızı, sıralama derecenizi ve hak ettiğiniz ödülleri işleriz. Ülke ve takım sıralamaları için cihazınızın dil/bölge ayarından türetilen ülke kodu kullanılır (hassas konum verisi toplanmaz). Sıralamalarda adil oyunu korumak amacıyla olağan dışı bölüm atlamaları veya kayıt tutarsızlıkları sunucu tarafında otomatik olarak denetlenir.',
+                  'When you participate in Tournaments, Weekly Race, Royal Balloon or Watch & Win live events, we process your event points, join time, ranking place and rewards claimed. For country and team leaderboards we use the country code derived from your device locale (no precise location data is collected). To keep leaderboards fair, unusual level jumps or save anomalies are checked automatically on our server.'
+                )}
+              </p>
+
+              <SubTitle>{t('3.11 Reklam aracılığı, oynanış analitiği ve kurulum ölçümü', '3.11 Ad mediation, gameplay analytics and install attribution')}</SubTitle>
+              <p>
+                {t(
+                  'Reklam gösterimi ve ödüllü reklamlar (İzle ve Kazan dahil) için Google AdMob ve Google Kullanıcı Mesajlaşma Platformu’na (UMP) ek olarak Unity LevelPlay (ironSource) reklam aracılığı ve Unity Ads kullanılabilir. Oyunun dengesini, bölüm zorluğunu ve performansını ölçmek amacıyla Google Analytics for Firebase üzerinden anonim oynanış olayları (örneğin bölüm başlangıç/bitişi, temel ekran ve özellik kullanımı) işlenir. Ayrıca Meta Ads uygulama kampanyalarından gelen yüklemeleri ve uygulama açılışlarını ölçmek amacıyla Meta (Facebook) SDK kullanılır; bu ölçüm iOS’ta Apple Uygulama İzleme Şeffaflığı (ATT) iznine ve ilgili bölgelerde reklam onay tercihlerinize tabidir.',
+                  'In addition to Google AdMob and Google User Messaging Platform (UMP), we may use Unity LevelPlay (ironSource) ad mediation and Unity Ads to serve interstitial and optional rewarded ads (including Watch & Win). To understand game balance, level difficulty and performance, we use Google Analytics for Firebase to process anonymous gameplay events (such as level start/end and core feature usage). We also use the Meta (Facebook) SDK to measure installs and app opens resulting from Meta Ads app campaigns; on iOS this respects Apple’s App Tracking Transparency (ATT) prompt and, where applicable, your consent choices.'
+                )}
+              </p>
             </Section>
 
             <Section title={t('4. Bilgileri Nasıl Kullanırız', '4. How We Use Information')}>
@@ -257,6 +300,12 @@ const KingdomSmashPrivacyPage = () => {
                 {t(
                   'Dünya sıralamasında profil adınız, avatarınız, çerçeveniz ve bölümünüz diğer oyunculara görünür. Lütfen profil adı olarak gerçek adınızı veya kişisel bilgi içeren bir ad kullanmayın.',
                   'Your profile name, avatar, frame and level are visible to other players on the world leaderboard. Please do not use your real name or anything personal as your profile name.'
+                )}
+              </p>
+              <p>
+                {t(
+                  'Ülke sıralamaları, Haftalık Yarış, Turnuvalar ve takım kartlarında ayrıca takım adınız, takım rolünüz ve profil istatistikleriniz (ilk denemede kazanma, en iyi seri, etkinlik galibiyetleri) diğer oyunculara görünebilir; takım sohbeti mesajlarınız takım üyelerinize, direkt mesajlarınız ise mesajlaştığınız arkadaşınıza görünür.',
+                  'On country leaderboards, Weekly Race, Tournaments and team/player cards, your team name, team role and profile stats (first-try wins, best streak, event wins) may also be visible to other players; your team chat messages are visible to your teammates, and direct messages are visible to the friend you message.'
                 )}
               </p>
               <SubTitle>{t('Hizmet sağlayıcılar', 'Service providers')}</SubTitle>
@@ -308,6 +357,7 @@ const KingdomSmashPrivacyPage = () => {
                     'Ses, müzik ve titreşim oyunun Ayarlar ekranından kapatılabilir.',
                     'Bildirimler: hatırlatmaları telefonunuzun ayarlarından açıp kapatabilirsiniz.',
                     'Hesabınızı ve bulut kaydınızı istediğiniz zaman oyunda (Ayarlar → Delete Account) veya Veri Silme sayfamızdan anında silebilirsiniz. Uygulamayı silmek cihazınızdaki tüm oyun verilerini siler.',
+                    'Sohbet ve engelleme: Ayarlar’dan takım sohbetini istediğiniz zaman kapatabilir, herhangi bir oyuncuyu engelleyebilir ve uygunsuz mesajları şikâyet edebilirsiniz.',
                   ],
                   [
                     'Ad consent: in the EU, EEA, UK and Switzerland the game asks for your consent on first launch; in US states with privacy laws you can opt out of the sale or sharing of your information for targeted advertising. You can change either choice at any time in Settings → Terms & Privacy → Privacy Choices.',
@@ -316,6 +366,7 @@ const KingdomSmashPrivacyPage = () => {
                     'Sound, music and vibration can be turned off in the game’s Settings.',
                     'Notifications: turn reminders on or off in your phone’s settings.',
                     'Delete your account and cloud save at once, at any time, in the game (Settings → Delete Account) or on our Data Deletion page. Deleting the app deletes all game data on your device.',
+                    'Chat and blocking: you can turn team chat off in Settings at any time, block any player and report inappropriate messages.',
                   ]
                 )}
               />
@@ -347,6 +398,7 @@ const KingdomSmashPrivacyPage = () => {
                     'Satın alma kayıtları: vergi ve ticaret mevzuatının gerektirdiği süre boyunca (Türkiye’de 10 yıla kadar).',
                     'Sunucu ve hata kayıtları: güvenlik ve hata ayıklama için 30 gün, ardından silinir.',
                     'Çökme raporları: Firebase Crashlytics tarafından en fazla 90 gün.',
+                    'Takım sohbeti, direkt mesajlar, arkadaşlıklar, engellemeler ve şikâyetler: takım veya hesabınız var olduğu sürece (sohbetlerde yalnızca son mesajlar tutulur); hesabınızı sildiğinizde silinir.',
                   ],
                   [
                     'Data on your device: until you delete the app.',
@@ -354,6 +406,7 @@ const KingdomSmashPrivacyPage = () => {
                     'Purchase records: for as long as tax and commercial law requires (up to 10 years in Turkey).',
                     'Server and error logs: 30 days for security and debugging, then deleted.',
                     'Crash reports: up to 90 days by Firebase Crashlytics.',
+                    'Team chat, direct messages, friendships, blocks and reports: kept while the team or your account exists (only the latest messages are kept per chat); deleted when you delete your account.',
                   ]
                 )}
               />
@@ -373,6 +426,12 @@ const KingdomSmashPrivacyPage = () => {
                 {t(
                   `Kingdom Smash genel kitleye yöneliktir ve 13 yaş altındaki çocuklara yönelik değildir; 13 yaş altındaki (AB’nin bazı ülkelerinde 16 yaş altındaki) çocuklardan bilerek kişisel veri toplamayız. Çocuğunuzun bize veri verdiğini düşünüyorsanız ${SUPPORT_EMAIL} adresine yazın; verileri sileriz.`,
                   `Kingdom Smash is intended for a general audience and is not directed at children under 13; we do not knowingly collect personal data from children under 13 (under 16 in some EU countries). If you believe your child has given us data, write to ${SUPPORT_EMAIL} and we will delete it.`
+                )}
+              </p>
+              <p>
+                {t(
+                  'Oyuncular Ayarlar’dan takım sohbetini kapatabilir; sohbet kişisel bilgilere karşı otomatik olarak filtrelenir ve oyuncular diğer kişileri şikâyet edebilir veya engelleyebilir.',
+                  'Players can turn team chat off in Settings; chat is filtered for personal information and players can report and block others.'
                 )}
               </p>
             </Section>

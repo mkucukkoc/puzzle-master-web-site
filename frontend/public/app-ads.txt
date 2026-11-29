@@ -1,5 +1,5 @@
 # Google AdMob
-google.com, pub-1143700358541625, DIRECT, f08c47fec0942fa0
+google.com, pub-6404138706630697, DIRECT, f08c47fec0942fa0
 
 # Unity Ads (Unity Dashboard → Monetization → Settings → Organization → App-ads.txt)
 unity.com, 163024600, DIRECT, 96cabb5fbdde37a7

@@ -3,8 +3,8 @@ import { Link } from 'react-router-dom';
 import { useLanguage } from '@/context/LanguageContext';
 
 const BlockBoomMark = () => (
-  <div className="relative h-11 w-11 overflow-hidden rounded-2xl border border-[#d7c8ff] bg-[#251b52] shadow-[0_10px_30px_rgba(77,58,163,0.24)]">
-    <img src="/games/block-boom/icon.png" alt="Block Boom!" className="h-full w-full object-cover" />
+  <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-2xl border border-[#ffc928] bg-[#0a2a8f] shadow-[0_10px_30px_rgba(11,70,216,0.24)]">
+    <img src="/games/block-boom/icon.png" alt="Smash Festival" className="h-full w-full object-cover" />
   </div>
 );
 
@@ -12,12 +12,12 @@ const BlockBoomLanguageSwitcher = () => {
   const { language, setLanguage } = useLanguage();
 
   return (
-    <div className="flex items-center gap-1 rounded-full border border-[#d8d2f4] bg-[#f1ecff] p-1">
+    <div className="flex items-center gap-1 rounded-full border border-[#cfe0ff] bg-[#e8f1ff] p-1">
       <button
         type="button"
         onClick={() => setLanguage('tr')}
         className={`px-2.5 py-1 text-[10px] font-semibold rounded-full transition-colors ${
-          language === 'tr' ? 'bg-[#251b52] text-white' : 'text-[#7b6cb2] hover:text-[#251b52]'
+          language === 'tr' ? 'bg-[#0a2a8f] text-white' : 'text-[#44557f] hover:text-[#0a2a8f]'
         }`}
       >
         TR
@@ -26,7 +26,7 @@ const BlockBoomLanguageSwitcher = () => {
         type="button"
         onClick={() => setLanguage('en')}
         className={`px-2.5 py-1 text-[10px] font-semibold rounded-full transition-colors ${
-          language === 'en' ? 'bg-[#251b52] text-white' : 'text-[#7b6cb2] hover:text-[#251b52]'
+          language === 'en' ? 'bg-[#0a2a8f] text-white' : 'text-[#44557f] hover:text-[#0a2a8f]'
         }`}
       >
         EN
@@ -47,17 +47,17 @@ const BlockBoomNav = ({ active }) => {
 
   const navLinkClass = page =>
     `text-xs sm:text-sm transition-colors ${
-      active === page ? 'text-[#6a45d8]' : 'text-[#7b6cb2] hover:text-[#251b52]'
+      active === page ? 'text-[#0b5cff]' : 'text-[#44557f] hover:text-[#0a2a8f]'
     }`;
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/92 backdrop-blur-md border-b border-[#d8d2f4]">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/92 backdrop-blur-md border-b border-[#cfe0ff]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 py-3 sm:py-4 flex justify-between items-center">
         <Link to="/" className="flex items-center gap-2 sm:gap-3 hover:opacity-80 transition-opacity">
           <BlockBoomMark />
           <div className="leading-tight">
-            <span className="block font-bold text-base sm:text-lg text-[#251b52]">Block Boom!</span>
-            <span className="block text-[11px] text-[#7b6cb2] font-semibold">Puzzle Website</span>
+            <span className="block font-bold text-base sm:text-lg text-[#0a2a8f]">Smash Festival</span>
+            <span className="hidden sm:block text-[11px] text-[#44557f] font-semibold">Official Game Page</span>
           </div>
         </Link>
 
@@ -77,7 +77,7 @@ const BlockBoomNav = ({ active }) => {
           </Link>
           <Link
             to="/block-boom"
-            className="px-3 sm:px-5 py-1.5 sm:py-2 bg-[#6a45d8] hover:bg-[#5837be] text-white text-xs sm:text-sm font-semibold rounded-full transition-colors whitespace-nowrap shadow-[0_10px_24px_rgba(106,69,216,0.22)]"
+            className="px-3 sm:px-5 py-1.5 sm:py-2 bg-[#0b5cff] hover:bg-[#0a46c4] text-white text-xs sm:text-sm font-semibold rounded-full transition-colors whitespace-nowrap shadow-[0_10px_24px_rgba(11,92,255,0.22)]"
           >
             {navLabels.tryApp}
           </Link>
